@@ -16,6 +16,8 @@
 
 ### Carte de l’équipe
 
+Sur cette capture, le message affiché sous le bouton Google est normal : le compte sélectionné n’appartenait pas au domaine universitaire `@uca.ac.ma`. L’application vérifie le domaine après la sélection du compte et refuse les adresses non autorisées.
+
 ![Verso de la carte présentant l’équipe du projet](captures/carte-equipe.png)
 
 ### Cartes de vote
