@@ -54,6 +54,14 @@ Le domaine `@uca.ac.ma` ne permet pas à lui seul de distinguer les étudiants d
 - Firebase Hosting
 - HTML, CSS et JavaScript
 
+## Organisation du code
+
+- `src/components` : les composants de l’en-tête, de la connexion, du profil et des cartes de vote.
+- `src/composables` : la logique partagée de l’application, les votes et l’animation de la carte étudiante.
+- `src/firebase.js` : la configuration des services Firebase.
+- `src/style.css` et `src/theme-ensa.css` : les styles de l’interface.
+- `firestore.rules` : les règles d’accès aux données et aux votes.
+
 ## Lancer le projet
 
 Prérequis : Node.js et npm, ainsi qu’un projet Firebase configuré avec Authentication et Cloud Firestore.
