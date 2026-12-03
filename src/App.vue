@@ -208,7 +208,7 @@ async function connexionGoogle() {
   connexionEnCours.value = true
   try {
     const fournisseur = new GoogleAuthProvider()
-    fournisseur.setCustomParameters({ hd: domaine })
+    fournisseur.setCustomParameters({ hd: domaine, prompt: 'select_account' })
     const resultat = await signInWithPopup(auth, fournisseur)
     const adresse = resultat.user.email || ''
     if (!resultat.user.emailVerified || !adresse.toLowerCase().endsWith('@' + domaine.toLowerCase())) {
