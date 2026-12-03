@@ -4,6 +4,28 @@
 
 **Application en ligne : [ensavotes.web.app](https://ensavotes.web.app)**
 
+## Aperçu
+
+### Connexion et carte étudiante
+
+![Page de connexion et recto de la carte étudiante](captures/connexion.png)
+
+### Inscription
+
+![Formulaire d’inscription et lettre des règles du campus](captures/inscription.png)
+
+### Carte de l’équipe
+
+![Verso de la carte présentant l’équipe du projet](captures/carte-equipe.png)
+
+### Cartes de vote
+
+![Carrousel des événements et résultat d’un vote](captures/votes.png)
+
+### Profil étudiant
+
+![Espace de modification du profil étudiant](captures/profil.png)
+
 ## Fonctionnalités
 
 - Connexion avec un compte Google universitaire ou avec une adresse et un mot de passe.
