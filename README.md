@@ -28,6 +28,10 @@ Sur cette capture, le message affiché sous le bouton Google est normal : le com
 
 ![Espace de modification du profil étudiant](captures/profil.png)
 
+### Version mobile
+
+![Connexion, profil et cartes de vote sur mobile](captures/mobile.svg)
+
 ## Fonctionnalités
 
 - Connexion avec un compte Google universitaire ou avec une adresse et un mot de passe.
